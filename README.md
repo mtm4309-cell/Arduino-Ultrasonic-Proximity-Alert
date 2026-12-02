@@ -58,15 +58,9 @@ The threshold can be adjusted through the `NEAR_DISTANCE_CM` variable.
 - Distance-to-delay mapping
 - Timing and control using Arduino
 
-## Development and Future Improvements
 
-This project is an initial exploration of Arduino-based proximity detection.
+[This project is an initial exploration of Arduino-based proximity detection.]
 
-Potential improvements include:
-
-- Smoother LED blinking using non-blocking timing (`millis()`).
-- Improved measurement reliability through sensor reading validation.
-- More responsive buzzer activation.
 - Additional visual indicators for different distance ranges.
 - Further hardware integration and enclosure design.
 
